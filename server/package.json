@@ -1,0 +1,12 @@
+{
+  "name": "yazarioo-server",
+  "version": "1.0.0",
+  "main": "game_server.js",
+  "scripts": {
+    "start": "node game_server.js"
+  },
+  "dependencies": {
+    "ws": "^8.17.0",
+    "uuid": "^10.0.0"
+  }
+}

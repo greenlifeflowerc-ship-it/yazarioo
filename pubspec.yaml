@@ -1,0 +1,39 @@
+name: agario_clone
+description: "A new Agar.io clone project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flame: ^1.18.0
+  flame_audio: ^2.10.0
+  web_socket_channel: ^3.0.0
+  provider: ^6.1.2
+  go_router: ^14.2.0
+  shared_preferences: ^2.3.2
+  hive_flutter: ^1.1.0
+  lottie: ^3.1.2
+  flutter_animate: ^4.5.0
+  uuid: ^4.4.0
+  vector_math: ^2.1.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.8
+  hive_generator: ^2.0.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/skins/
+    - assets/audio/
+    - assets/fonts/
+    - assets/animations/
